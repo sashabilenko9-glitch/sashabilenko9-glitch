@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Oleksandr, developer">
+  <rect width="1200" height="260" rx="20" fill="#161412"/>
+  <defs>
+    <pattern id="holes" width="40" height="30" patternUnits="userSpaceOnUse">
+      <rect x="12" y="8" width="16" height="14" rx="3" fill="#3a3530"/>
+    </pattern>
+  </defs>
+  <rect y="6" width="1200" height="30" fill="url(#holes)"/>
+  <rect y="6" width="1200" height="30" fill="url(#holes)" transform="rotate(180 600 130)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="128" font-size="64" font-weight="700" fill="#f4efe8">Oleksandr</text>
+    <text x="600" y="180" font-size="26" letter-spacing="6" fill="#f0a62b">DEVELOPER</text>
+  </g>
+</svg>
